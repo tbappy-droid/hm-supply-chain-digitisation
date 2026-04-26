@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 Tanvir Ahmed
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Note on data and figures
+------------------------
+The CSV / XLSX files in `data/` are derived from publicly available corporate
+disclosures and third-party indices (H&M Group annual & sustainability reports,
+the H&M Supplier List, the Fashion Transparency Index, and Workforce Disclosure
+Initiative reports). They are redistributed here under fair-dealing for
+academic research. Original copyright remains with the respective publishers.
+
+The dissertation text and all generated figures/tables in `output/` are
+(c) 2026 Tanvir Ahmed and licensed CC BY-NC 4.0 for non-commercial reuse with
+attribution.

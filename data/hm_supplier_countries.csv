@@ -1,0 +1,21 @@
+country,iso_code,num_factories_2020,num_factories_2022,num_factories_2024,num_workers_2024,tier,region,latitude,longitude,digital_readiness_score
+Bangladesh,BD,245,260,285,680000,1,South Asia,23.685,90.3563,3.2
+China,CN,155,140,130,195000,1,East Asia,35.8617,104.1954,7.8
+Turkey,TR,78,85,92,98000,1,Europe,38.9637,35.2433,6.5
+Cambodia,KH,62,68,75,112000,1,Southeast Asia,12.5657,104.9910,3.0
+India,IN,52,58,68,95000,1,South Asia,20.5937,78.9629,4.8
+Myanmar,MM,42,35,28,32000,1,Southeast Asia,21.9162,95.9560,2.1
+Vietnam,VN,35,42,52,78000,1,Southeast Asia,14.0583,108.2772,4.5
+Indonesia,ID,28,32,38,52000,1,Southeast Asia,-0.7893,113.9213,4.2
+Pakistan,PK,22,25,30,42000,1,South Asia,30.3753,69.3451,3.5
+Ethiopia,ET,15,18,22,28000,1,East Africa,9.1450,40.4897,2.0
+Italy,IT,12,14,18,8500,1,Europe,41.8719,12.5674,8.2
+Portugal,PT,10,12,15,6200,1,Europe,39.3999,-8.2245,7.5
+Romania,RO,8,10,12,5800,1,Europe,45.9432,24.9668,6.0
+Sri Lanka,LK,8,10,12,15000,1,South Asia,7.8731,80.7718,3.8
+Morocco,MA,6,8,10,8500,1,North Africa,31.7917,-7.0926,4.0
+Egypt,EG,5,7,9,7200,1,North Africa,26.8206,30.8025,3.9
+South Korea,KR,4,5,6,2800,1,East Asia,35.9078,127.7669,8.5
+Taiwan,TW,3,4,5,2200,2,East Asia,23.6978,120.9605,8.0
+Japan,JP,2,3,4,1500,2,East Asia,36.2048,138.2529,8.8
+Thailand,TH,5,8,12,18000,1,Southeast Asia,15.8700,100.9925,5.2

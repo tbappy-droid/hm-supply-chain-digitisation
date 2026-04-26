@@ -1,0 +1,6 @@
+Metric,N,Min,Max,Mean,Std Dev,First Year Value,Last Year Value
+Net Sales (SEK m),6,"187,031","236,035","218,803.2","20,798.1","232,755","234,478"
+Operating Margin (%),6,1,8,5.5,2.8,8,7
+Total Stores,6,"4,253","5,076","4,663.7",349.1,"5,076","4,253"
+Avg Employees (FTE),6,"97,710","126,376","108,235.2","9,987.8","126,376","97,710"
+Recycled/Sustainable Materials (%),6,57,89,76.7,13.0,57,89
